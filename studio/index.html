@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Piano Mastery Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#13131b">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+<link rel="modulepreload" href="./js/core.js">
+<link rel="modulepreload" href="./js/theory-core.js">
+<script type="module" src="./js/app.js"></script>
+</head>
+<body>
+<header id="hud">
+  <nav id="tabs" role="tablist" aria-label="โมดูล"></nav>
+  <div class="hud-tools">
+    <button type="button" id="midi">ต่อเปียโน</button>
+    <button type="button" id="wake" aria-pressed="false">จอไม่ดับ</button>
+    <button type="button" id="theme">โหมดสว่าง</button>
+    <button type="button" id="glossary" aria-expanded="false" aria-controls="thai-glossary">คู่มือไทย</button>
+    <button type="button" id="panic">หยุดทุกเสียง</button>
+    <button type="button" id="settings">ตั้งค่า</button>
+  </div>
+</header>
+<main id="view" role="tabpanel" tabindex="-1"></main>
+<footer id="piano"></footer>
+<dialog id="thai-glossary" aria-label="คู่มือเครื่องหมายดนตรีภาษาไทย"></dialog>
+<dialog id="drawer" aria-label="ตั้งค่าและปรับเทียบ"></dialog>
+<noscript>แอปนี้ต้องเปิด JavaScript</noscript>
+</body>
+</html>
